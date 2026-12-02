@@ -148,12 +148,14 @@
 # print(c)
 
 
+# a = 5, 10, 15
+#
+# print(type(a))
 
 
-
-
-
-
+# a = (4, )
+#
+# print(type(a))
 
 
 
