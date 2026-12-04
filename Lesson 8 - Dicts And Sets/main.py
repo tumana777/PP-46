@@ -135,18 +135,99 @@
 # print(new_names)
 # print(popped_name)
 
-names = ["Otar", "Nino", "Alex", "Walter", "John", "Jane", "Jessica", "Megi"]
-
-names_dict = dict.fromkeys(names, "teacher")
-
-print(names_dict)
-
-
+# names = ["Otar", "Nino", "Alex", "Walter", "John", "Jane", "Jessica", "Megi"]
+#
+# names_dict = dict.fromkeys(names, "teacher")
+#
+# print(names_dict)
 
 
+# my_dict = {i: i ** 2 for i in range(1, 11) if i % 2 == 0}
+# my_dict = {i: i ** 2 if i % 2 == 0 else "test" for i in range(1, 11) }
+
+# print(my_dict)
 
 
+# my_dict = {"name": "otar" for i in range(1, 11)}
+#
+# print(my_dict)
 
 
+# students = {
+#     "student1": {
+#         "name": "otar",
+#         "age": 35,
+#         "grades": {
+#             "math": 5,
+#             "english": 4,
+#         }
+#     },
+#     "student2": {
+#         "name": "nino",
+#         "age": 25,
+#         "grades": {
+#             "math": 3,
+#             "english": 5,
+#         }
+#     },
+#     "student3": {
+#         "name": "alex",
+#         "age": 25,
+#         "grades": {
+#             "math": 4,
+#             "english": 3,
+#         }
+#     }
+# }
+#
+# print(students["student1"]["grades"]["english"])
+# print(students["student2"]["grades"]["english"])
+# print(students["student3"]["grades"]["english"])
 
 
+# my_set = {7, 5, 4, 2, 9, 4, 6}
+
+
+# print(type(my_set))
+# print(len(my_set))
+# print(my_set)
+
+# names_list = ["Otar", "Nino", "Alex", "Jessica", "Otar"]
+#
+# names_set = set(names_list)
+
+# print(type(names_set))
+# print(names_set)
+
+# names = {"Otar", "Nino", "Alex", "Jessica"}
+#
+# print(names)
+
+# lst = list(names)
+
+# print("Otar" in names)
+
+# names = {"Otar", "Nino", "Alex", "Jessica"}
+
+# names.pop()
+
+# print(names)
+
+# my_set = {7, 100, 5, 4, -200, 2, 9, 4, 6}
+
+# print(my_set)
+
+# print(hash("Otar"))
+
+# names = {"Otar", "Nino", "Alex", "Jessica"}
+#
+# for name in names:
+#     print(name)
+
+# my_set = {1, False, "Otar", 3.14, None, True, (1, 2, 3)}
+
+# print(my_set)
+#
+# fr_set = frozenset(my_set)
+#
+# print(fr_set)
